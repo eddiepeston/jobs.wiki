@@ -2,12 +2,13 @@ There are thousands of job portals available on the internet for job seekers in 
 Best Job Portals in United States
 
 ***
-1.	[Localjobs.Sulekha.com](http://localjobs.sulekha.com/)2.	USAjobs.gov
-3.	USA.gov
-4.	Learn4Good.com
-5.	JobsearchUSA.org
-6.	Jobs.Monster.com
-7.	Indeed.com
-8.	Linkedin.com/jobs
-9.	Careers.org/Jobs
-10.	CareerBuilder.com
+1.	[Localjobs.Sulekha.com](http://localjobs.sulekha.com/)
+2.	[USAjobs.gov](https://www.usajobs.gov/)
+3.	[USA.gov](https://www.usa.gov/)
+4.	[Learn4Good.com](http://www.learn4good.com/)
+5.	[JobsearchUSA.org](http://jobsearchusa.org/)
+6.	[Jobs.Monster.com](http://www.monster.com/jobs/)
+7.	[Indeed.com](http://indeed.com/)
+8.	[Linkedin.com/jobs](https://www.linkedin.com/jobs/?trk=jobs-home-jobsfe-redirect)
+9.	[Careers.org/Jobs](http://careers.org/Jobs)
+10.	[CareerBuilder.com](http://www.careerbuilder.com/)
